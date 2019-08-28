@@ -1,7 +1,7 @@
 # Push
 * git add FILNAMN eller . - Lägg till filer
 * git status - Kontrollera repots status
-*git commit -m "meddelande" - För att lsätta ett commit message
+*git commit -m "meddelande" - För att sätta ett commit message
 *git push - Pusha/ladda upp din commit
 
 # Pull
